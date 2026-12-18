@@ -1,0 +1,17 @@
+{
+  "name": "youtube-staff",
+  "metadata": {
+    "description": "Hire AI employees from your favourite YouTube creators."
+  },
+  "owner": {
+    "name": "ZakRunsAds"
+  },
+  "plugins": [
+    {
+      "name": "youtube-staff",
+      "source": "./",
+      "description": "Hire AI employees from your favourite YouTube creators.",
+      "category": "productivity"
+    }
+  ]
+}

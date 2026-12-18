@@ -1,0 +1,6 @@
+{
+  "name": "youtube-staff",
+  "version": "1.3.1",
+  "description": "Hire AI employees from your favourite YouTube creators. /hire turns their videos into a staff member that cites the video and minute behind every rule; /ask routes any question to the right one.",
+  "author": { "name": "ZakRunsAds" }
+}
